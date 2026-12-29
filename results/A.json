@@ -1,0 +1,121 @@
+{
+  "D1": {
+    "question": "How many eggs does a female red palm weevil lay?",
+    "answer": "A female red palm weevil typically deposits **between 200 and 300 eggs** in separate holes or cavities on the host plant【1】.",
+    "sources": [
+      "Red_Palm_Weevil_Factsheet_2024.pdf p.6"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "llm_calls": 1,
+    "tokens_in": 801,
+    "tokens_out": 114,
+    "seconds": 1.1,
+    "date": "2026-12-29 12:53"
+  },
+  "D2": {
+    "question": "Which months are good to take the baby plants off the mother date tree?",
+    "answer": "The best time to take the baby plants (offshoots) off the mother date tree is from May through August【3】.",
+    "sources": [
+      "DatePalm_DateGardening.pdf p.4"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "llm_calls": 1,
+    "tokens_in": 764,
+    "tokens_out": 136,
+    "seconds": 0.4,
+    "date": "2026-12-29 12:53"
+  },
+  "D3": {
+    "question": "How do you remove an offshoot from the mother palm and how should you take care of it after planting?",
+    "answer": "To remove an off‑shoot (pup) you should:\n\n1. **Separate the pup from the mother palm** – expose the roots at the base, then use a large hammer and chisel to cut through the connecting tissue between the mother palm and the off‑shoot, making sure you take the roots with the pup rather than just cutting the top off【3†L1-L3】.  \n2. **Prepare the off‑shoot** – before detaching, tie the fronds tightly together about three‑quarters of the way up the trunk and trim the excess foliage above the tie to reduce water loss during transplant shock【3†L4-L6】.  \n\nAfter removal, care for the off‑shoot as follows:\n\n1. **Planting** – place it in a pre‑dug hole that is slightly deeper than the depth at which it was growing on the mother palm【1†L2-L3】.  \n2. **Tying** – leave the tied fronds in place until new growth appears; the tied fronds may die, but new leaves should be visible by fall【1†L4-L5】.  \n3. **Watering** – keep the new off‑shoot well watered, but allow the soil to dry out a little between waterings【1†L7-L8】.  \n4. **Optional nursery step** – the off‑shoot can first be placed in a container in a holding nursery and then transplanted out the following spring if desired【1†L3-L4】.  \n\nGive the off‑shoot time to establish; they often surprise you with their vigor【1†L6-L7】.",
+    "sources": [
+      "DatePalm_DateGardening.pdf p.4",
+      "2002-3217.pdf p.2"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "llm_calls": 1,
+    "tokens_in": 761,
+    "tokens_out": 470,
+    "seconds": 1.2,
+    "date": "2026-12-29 12:53"
+  },
+  "D4": {
+    "question": "What is the Bayoud disease?",
+    "answer": "Bayoud is a deadly microbial disease of date palms that can devastate entire groves, wiping out about 95 percent of the palms in an affected area; it has recently swept across parts of North Africa, including Morocco and Libya【1】.",
+    "sources": [
+      "DatePalm_DateGardening.pdf p.2"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "llm_calls": 1,
+    "tokens_in": 727,
+    "tokens_out": 170,
+    "seconds": 0.6,
+    "date": "2026-12-29 12:54"
+  },
+  "S1": {
+    "question": "What was the total harvest of Deglet Nour on our farm in 2025, in kg?",
+    "answer": "I don't have enough information in the documents to answer this question.",
+    "sources": [],
+    "model": "openai/gpt-oss-120b",
+    "llm_calls": 1,
+    "tokens_in": 727,
+    "tokens_out": 126,
+    "seconds": 0.5,
+    "date": "2026-12-29 12:54"
+  },
+  "S2": {
+    "question": "Which parcel of our farm had the highest harvest per palm in 2026?",
+    "answer": "I don't have enough information in the documents to answer this question.",
+    "sources": [],
+    "model": "openai/gpt-oss-120b",
+    "llm_calls": 1,
+    "tokens_in": 924,
+    "tokens_out": 110,
+    "seconds": 0.4,
+    "date": "2026-12-29 12:54"
+  },
+  "W1": {
+    "question": "How many tonnes of dates did Tunisia export in the 2025/2026 season?",
+    "answer": "I don't have enough information in the documents to answer this question.",
+    "sources": [],
+    "model": "openai/gpt-oss-120b",
+    "llm_calls": 1,
+    "tokens_in": 803,
+    "tokens_out": 101,
+    "seconds": 0.5,
+    "date": "2026-12-29 12:55"
+  },
+  "C1": {
+    "question": "Which of our parcels got no treatment in 2026, and how can we detect the red palm weevil there?",
+    "answer": "I don't have enough information in the documents to answer this question.",
+    "sources": [],
+    "model": "openai/gpt-oss-120b",
+    "llm_calls": 1,
+    "tokens_in": 847,
+    "tokens_out": 165,
+    "seconds": 0.7,
+    "date": "2026-12-29 12:55"
+  },
+  "C2": {
+    "question": "How big is an adult red palm weevil according to our documents, and is this pest present in Tunisia?",
+    "answer": "I don't have enough information in the documents to answer this question.",
+    "sources": [],
+    "model": "openai/gpt-oss-120b",
+    "llm_calls": 1,
+    "tokens_in": 699,
+    "tokens_out": 91,
+    "seconds": 0.9,
+    "date": "2026-12-29 12:55"
+  },
+  "T1": {
+    "question": "Which variety did we harvest the most in 2026, how much nitrogen fertilizer do the documents advise for palms, and what is the latest news about Tunisian date exports?",
+    "answer": "I don't have enough information in the documents to answer this question.",
+    "sources": [],
+    "model": "openai/gpt-oss-120b",
+    "llm_calls": 1,
+    "tokens_in": 850,
+    "tokens_out": 216,
+    "seconds": 0.7,
+    "date": "2026-12-29 12:56"
+  }
+}
