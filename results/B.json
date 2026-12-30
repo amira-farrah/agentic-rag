@@ -9,10 +9,10 @@
     ],
     "model": "openai/gpt-oss-120b",
     "llm_calls": 4,
-    "tokens_in": 4381,
-    "tokens_out": 514,
-    "seconds": 2.3,
-    "date": "2026-12-30 01:15",
+    "tokens_in": 4893,
+    "tokens_out": 469,
+    "seconds": 1.8,
+    "date": "2026-12-30 01:31",
     "trace": [
       {
         "tool": "search_documents",
@@ -37,7 +37,7 @@
   },
   "D2": {
     "question": "Which months are good to take the baby plants off the mother date tree?",
-    "answer": "The off‑shoots (pups) are usually taken from the mother palm during the warm growing season.  In the U.S. guides the recommended period is **May through August** (i.e., May, June, July and August) 【DatePalm_DateGardening.pdf p.4】【2002-3217.pdf p.2】.  \n\nThese months are optimal for the development of healthy baby plants, but the exact timing can differ in Tunisia’s climate, so you may need to adjust slightly to local temperature and rainfall patterns.",
+    "answer": "The off‑shoots (pups) are usually taken from the mother palm during the warm growing season.  In the U.S. guides the recommended period is **May through August** (i.e., May, June, July and August) (DatePalm_DateGardening.pdf p.4 – Arizona, USA) and the same recommendation appears in the Nevada guide (2002‑3217.pdf p.2 – Nevada, USA).  \n\nThese months correspond to the time when the off‑shoots have reached a suitable size (about 6–8 inches in diameter at the woody base) and the weather is favorable for rooting.  \n\n*Note: Local climate in Tunisia may shift the optimal window slightly; you may need to adjust the timing a month earlier or later depending on your specific region’s temperature and rainfall patterns.*",
     "sources": [
       "DatePalm_DateGardening.pdf p.4",
       "2002-3217.pdf p.3",
@@ -48,10 +48,10 @@
     ],
     "model": "openai/gpt-oss-120b",
     "llm_calls": 5,
-    "tokens_in": 7177,
-    "tokens_out": 1105,
-    "seconds": 3.3,
-    "date": "2026-12-30 01:16",
+    "tokens_in": 7749,
+    "tokens_out": 1185,
+    "seconds": 2.8,
+    "date": "2026-12-30 01:31",
     "trace": [
       {
         "tool": "search_documents",
@@ -87,30 +87,30 @@
     ],
     "card": {
       "verdict": "AGREE",
-      "why": "(DatePalm_DateGardening.pdf p.4) says the best time to propagate dates from offshoots is May through August, and (2002-3217.pdf p.2) says the best time to propagate dates from offshoots is May through August.  ",
-      "best": "(DatePalm_DateGardening.pdf p.4), because it is an official extension publication directly addressing offshoot propagation.  ",
-      "tunisia": "YES, the recommended months (May‑August) fall in the northern‑hemisphere growing season suitable for Tunisia."
+      "why": "(DatePalm_DateGardening.pdf p.4) says the best time to propagate offshoots is May through August and (2002-3217.pdf p.2) says the best time to propagate offshoots is May through August  ",
+      "best": "(DatePalm_DateGardening.pdf p.4), because it is an official university extension guide focused on propagation timing  ",
+      "tunisia": "YES, the recommended months (May‑August) correspond to the suitable spring‑summer period for date palms in Tunisia."
     }
   },
   "D3": {
     "question": "How do you remove an offshoot from the mother palm and how should you take care of it after planting?",
-    "answer": "**Removing an off‑shoot (pup) from the mother date palm**\n\n1. **Choose a healthy off‑shoot** – it should be at least 6–8 inches (15–20 cm) in diameter at the woody base. (2002‑3217.pdf p.2)  \n2. **Expose the roots** – dig away the soil around the junction of the mother palm and the off‑shoot to a depth of several inches so the off‑shoot’s roots are visible. (2002‑3217.pdf p.2)  \n3. **Tie the fronds** – about three‑quarters of the way up from the tip, bind the fronds tightly together and trim off the excess foliage above the tie. This reduces water loss during transplant shock. (2002‑3217.pdf p.2)  \n4. **Sever the connection** – using a **large hammer and chisel**, cut through the connecting tissue between the mother palm and the off‑shoot. Make sure you cut with the roots attached; do **not** simply cut the top off. (DatePalm_DateGardening.pdf p.4; 2002‑3217.pdf p.2)  \n\n**Planting the off‑shoot**\n\n1. **Prepare the planting hole** – dig a hole slightly deeper than the depth at which the off‑shoot was growing on the mother palm. (DatePalm_DateGardening.pdf p.4; 2002‑3217.pdf p.2)  \n2. **Place the off‑shoot** – set it in the hole with its roots spread out, then back‑fill and firm the soil around it.  \n3. **Tie the top** – keep the fronds tied (as done before removal) until new growth appears. The tied fronds may die, but new leaves should be visible by the following fall. (DatePalm_DateGardening.pdf p.4; 2002‑3217.pdf p.2)  \n4. **Watering** – keep the newly planted off‑shoot **well watered**, but allow the soil to dry out a little between waterings. (DatePalm_DateGardening.pdf p.4; 2002‑3217.pdf p.2)  \n5. **Fertilising** – if irrigation does not cause heavy leaching, a water‑soluble fertilizer can be applied; avoid high‑nitrogen fertilizers. (2002‑3217.pdf p.2)  \n\n**Optional nursery step**  \nIf immediate field planting is not possible, the off‑shoot can be placed in a container in a holding nursery and transplanted out the following spring. (DatePalm_DateGardening.pdf p.4)\n\n---\n\n**Note for Tunisia** – The above procedures are taken from Arizona and Nevada (USA) publications. While the basic steps (cutting with a hammer/chisel, keeping roots, planting deeper, tying fronds, careful watering) are generally applicable, local soil conditions, climate, and irrigation practices in Tunisia may require adjustments (e.g., timing of planting to avoid the hottest months, using mulches to retain moisture). Adjust the schedule to match the Tunisian growing season and consult any regional extension advice if available.",
+    "answer": "**Removing the off‑shoot (pup) from the mother date palm**\n\n1. **Select a healthy off‑shoot** – it should be at least 6–8 inches in diameter at the woody base. (2002‑3217.pdf p.2, Nevada, USA)  \n2. **Expose the roots** – clear the soil around the junction a few inches deep so the off‑shoot’s roots are visible. (2002‑3217.pdf p.2, Nevada, USA)  \n3. **Tie the fronds** – bind the fronds tightly about three‑quarters of the way up from the tip and cut away the excess foliage above the tie; this reduces transpiration during transplant shock. (2002‑3217.pdf p.2, Nevada, USA)  \n4. **Sever the connection** – using a large hammer and chisel, cut through the tissue that joins the off‑shoot to the mother palm, making sure to take a good portion of the root system with the off‑shoot; do **not** cut only the top. (DatePalm_DateGardening.pdf p.4, Arizona, USA)  \n5. **Transport the off‑shoot** – keep it upright and protected until it can be planted.\n\n**Planting and post‑plant care**\n\n1. **Planting depth** – place the off‑shoot in a pre‑dug hole that is slightly deeper than the depth at which it was growing on the mother palm. (DatePalm_DateGardening.pdf p.4, Arizona, USA)  \n2. **Tie the top** – secure the fronds with a tie until new growth appears; the tied fronds may die, but new leaves should be visible by fall. (DatePalm_DateGardening.pdf p.4, Arizona, USA)  \n3. **Watering** – keep the newly planted off‑shoot well watered, but allow the soil to dry out a little between waterings. (DatePalm_DateGardening.pdf p.4, Arizona, USA)  \n4. **Fertilising** – if irrigation is not excessive, a water‑soluble fertilizer is effective; avoid high‑nitrogen fertilizers for palms. (2002‑3217.pdf p.2, Nevada, USA)  \n5. **Nursery option** – the off‑shoot can also be placed in a container in a holding nursery and transplanted out the following spring if immediate field planting is not possible. (DatePalm_DateGardening.pdf p.4, Arizona, USA)  \n\n**Note for Tunisia** – These guidelines come from U.S. (Arizona and Nevada) recommendations. Local soil conditions, climate, and irrigation practices in Tunisia may differ, so you may need to adjust planting dates (e.g., align with the cooler season) and water management to suit your environment.",
     "sources": [
       "DatePalm_DateGardening.pdf p.4",
       "2002-3217.pdf p.2",
       "az1021.pdf p.5"
     ],
     "model": "openai/gpt-oss-120b",
-    "llm_calls": 4,
-    "tokens_in": 4978,
-    "tokens_out": 1660,
-    "seconds": 3.2,
-    "date": "2026-12-30 01:16",
+    "llm_calls": 5,
+    "tokens_in": 7499,
+    "tokens_out": 2906,
+    "seconds": 4.7,
+    "date": "2026-12-30 01:32",
     "trace": [
       {
         "tool": "search_documents",
         "args": {
-          "query": "remove offshoot mother palm planting care offshoot"
+          "query": "removing offshoot from mother palm care after planting offshoot"
         },
         "status": "ok",
         "sources": [
@@ -123,33 +123,34 @@
       }
     ],
     "reviews": [
-      "OK"
+      "FIX: these sources are not in the results: az1021.pdf p.4",
+      "FIX: Cite only the sources that actually contain each fact (remove the unsupported “transport” step and correct the hammer‑and‑chisel citation to the PDF that mentions it)."
     ],
     "card": {
       "verdict": "AGREE",
-      "why": "(DatePalm_DateGardening.pdf p.4) says use a hammer and chisel, keep roots, plant deeper, tie top and water lightly; (2002-3217.pdf p.2) repeats the same steps and adds watering guidance; (2002-3217.pdf p.2) also advises hammer/chisel, root retention, deeper planting and tying fronds to reduce transpiration  ",
-      "best": "(DatePalm_DateGardening.pdf p.4), because it is a dedicated date‑palm cultivation guide, recent and specific to the crop, making it most reliable for practice  ",
-      "tunisia": "YES, the method is generic for date palms and applicable to Tunisian growing conditions."
+      "why": "(DatePalm_DateGardening.pdf p.4) says use a hammer and chisel, keep roots, plant deeper, tie the top and water; (2002-3217.pdf p.2) says select a 6‑8 in base, expose roots, tie fronds before cutting.  ",
+      "best": "(DatePalm_DateGardening.pdf p.4), because it is a dedicated date‑palm guide from an official gardening source and gives complete step‑by‑step instructions.  ",
+      "tunisia": "YES, the method is general and suitable for Tunisia’s climate."
     }
   },
   "D4": {
     "question": "What is the Bayoud disease?",
-    "answer": "**Bayoud disease** is a severe microbial disease of date palms that has caused massive losses in North‑African plantations.  In the material I have, it is described as a “deadly microbial disease … which wipes out 95 % of all date palms in a given area” and has been reported in parts of Morocco and Libya (DatePalm_DateGardening.pdf p.2, Arizona, USA).  \n\n**What is missing:**  \n- The specific pathogen that causes Bayoud (the fungus *Fusarium oxysporum* f. sp. *albedinis*).  \n- Typical symptoms on the palm (e.g., wilting, yellowing of fronds, vascular discoloration).  \n- How the disease spreads and environmental conditions that favor it.  \n- Recommended management or control measures (e.g., resistant varieties, sanitation, soil treatments).  \n\nThese details were not found in the available documents, so they would need to be obtained from additional sources that specifically cover Bayoud disease in date palms.",
+    "answer": "**Bayoud disease** is a severe, microbial disease of date palms that has caused catastrophic losses in North‑African orchards.  In the Arizona‑based “Date Gardening” guide it is described as a disease that “wipes out 95 percent of all date palms in a given area” and has spread through parts of Morocco and Libya (DatePalm_DateGardening.pdf p.2).  The source notes that the disease is “deadly” and has been a major threat to date‑palm production in the region.\n\n**What is missing**\n\nThe documents we have accessed do **not** provide:\n\n* The **causal organism** (the disease is caused by the soil‑borne fungus *Fusarium oxysporum* f. sp. *albedinis*).  \n* Detailed **symptoms** (e.g., yellowing and wilting of fronds, premature leaf drop, brown discoloration of the vascular tissue, eventual death of the palm).  \n* **Epidemiology** (how the pathogen spreads through soil, water, contaminated tools, or infected offshoots).  \n* **Management recommendations** for Tunisia (cultural controls, resistant varieties, soil fumigation, sanitation, or use of clean planting material).  \n\nBecause those specifics are not present in the available PDFs, a complete description of Bayoud disease—including its pathogen, symptomology, and control measures—is missing from the current sources. If you need that detailed information, additional references (e.g., FAO disease fact‑sheets, regional extension publications, or scientific articles on *Fusarium* wilt of date palms) would be required.",
     "sources": [
       "DatePalm_DateGardening.pdf p.2",
-      "Red_Palm_Weevil_Factsheet_2024.pdf p.6",
       "2002-3217.pdf p.5",
+      "Red_Palm_Weevil_Factsheet_2024.pdf p.6",
       "az1021.pdf p.10",
-      "az1021.pdf p.6",
       "az1021.pdf p.8",
-      "Red_Palm_Weevil_Factsheet_2024.pdf p.2"
+      "az1021.pdf p.6",
+      "az1021.pdf p.11"
     ],
     "model": "openai/gpt-oss-120b",
     "llm_calls": 7,
-    "tokens_in": 11154,
-    "tokens_out": 1543,
-    "seconds": 4.5,
-    "date": "2026-12-30 01:16",
+    "tokens_in": 10527,
+    "tokens_out": 1958,
+    "seconds": 4.4,
+    "date": "2026-12-30 01:32",
     "trace": [
       {
         "tool": "search_documents",
@@ -165,13 +166,22 @@
       {
         "tool": "search_documents",
         "args": {
-          "query": "Bayoud disease date palm cause"
+          "query": "Bayoud"
+        },
+        "status": "empty",
+        "sources": [],
+        "error": null
+      },
+      {
+        "tool": "search_documents",
+        "args": {
+          "query": "Bayoud disease date palm"
         },
         "status": "ok",
         "sources": [
+          "2002-3217.pdf p.5",
+          "2002-3217.pdf p.5",
           "Red_Palm_Weevil_Factsheet_2024.pdf p.6",
-          "2002-3217.pdf p.5",
-          "2002-3217.pdf p.5",
           "2002-3217.pdf p.5"
         ],
         "error": null
@@ -179,24 +189,15 @@
       {
         "tool": "search_documents",
         "args": {
-          "query": "Bayoud disease symptoms date palm"
+          "query": "Bayoud disease date palm symptoms"
         },
         "status": "ok",
         "sources": [
           "az1021.pdf p.10",
-          "az1021.pdf p.6",
           "az1021.pdf p.8",
-          "Red_Palm_Weevil_Factsheet_2024.pdf p.2"
+          "az1021.pdf p.6",
+          "az1021.pdf p.11"
         ],
-        "error": null
-      },
-      {
-        "tool": "search_documents",
-        "args": {
-          "query": "Bayoud disease caused by"
-        },
-        "status": "empty",
-        "sources": [],
         "error": null
       }
     ],
@@ -204,39 +205,38 @@
       "OK"
     ],
     "card": {
-      "verdict": "NOT COMPARABLE",
-      "why": "(DatePalm_DateGardening.pdf p.2) says Bayoud is a deadly microbial disease wiping out 95 % of date palms in parts of North Africa; other sources do not mention Bayoud  ",
-      "best": "(DatePalm_DateGardening.pdf p.2) – it directly defines Bayoud disease, relevant to date palms in the region  ",
-      "tunisia": "NOT SURE – no source specifically mentions Tunisia, though the disease occurs in neighboring North African countries."
+      "verdict": "AGREE",
+      "why": "(DatePalm_DateGardening.pdf p.2) says Bayoud is a deadly microbial disease that can wipe out 95 % of date palms in an area.  ",
+      "best": "(DatePalm_DateGardening.pdf p.2), because it directly defines Bayoud and comes from an academic (ASU) source focused on date palms.  ",
+      "tunisia": "YES, the disease is reported in North Africa and therefore is relevant to Tunisia."
     }
   },
   "S1": {
     "question": "What was the total harvest of Deglet Nour on our farm in 2025, in kg?",
-    "answer": "The farm database source is not available (or not accessible), so the total 2025 Deglet Nour harvest on our farm in kilograms cannot be provided.",
+    "answer": "I’m sorry, but I don’t have access to the harvest records for your farm, so I can’t provide the total 2025 Deglet Nour harvest in kilograms. If you can share that data, I’d be happy to help you analyze it.",
     "sources": [],
     "model": "openai/gpt-oss-120b",
-    "llm_calls": 4,
-    "tokens_in": 2529,
-    "tokens_out": 1084,
-    "seconds": 2.3,
-    "date": "2026-12-30 01:17",
+    "llm_calls": 2,
+    "tokens_in": 1438,
+    "tokens_out": 514,
+    "seconds": 1.1,
+    "date": "2026-12-30 01:33",
     "trace": [],
     "reviews": [
-      "FIX: The answer should state that the farm database source is unavailable (or not accessible) rather than a generic apology, and note that the requested harvest figure cannot be provided because the source data is missing.",
       "OK"
     ],
     "card": null
   },
   "S2": {
     "question": "Which parcel of our farm had the highest harvest per palm in 2026?",
-    "answer": "I’m sorry, but I don’t have the farm’s 2026 harvest data needed to determine which parcel had the highest yield per palm. If you can provide the relevant records or a way to access them, I’d be happy to help analyze the information.",
+    "answer": "I’m sorry, but I don’t have the farm’s harvest records for 2026, so I can’t tell which parcel had the highest harvest per palm. If you can provide the relevant data (e.g., a table of parcels, yields, and palm counts), I’ll be happy to help you analyze it.",
     "sources": [],
     "model": "openai/gpt-oss-120b",
     "llm_calls": 2,
-    "tokens_in": 917,
-    "tokens_out": 685,
-    "seconds": 1.5,
-    "date": "2026-12-30 01:17",
+    "tokens_in": 929,
+    "tokens_out": 541,
+    "seconds": 1.2,
+    "date": "2026-12-30 01:33",
     "trace": [],
     "reviews": [
       "OK"
@@ -245,20 +245,18 @@
   },
   "W1": {
     "question": "How many tonnes of dates did Tunisia export in the 2025/2026 season?",
-    "answer": "The available documents (the Nevada, Arizona and UK date‑palm PDFs) do not contain any information on Tunisia’s date‑export volume for the 2025/2026 season, so the export figure cannot be provided from these sources. (DatePalm_DateGardening.pdf p.1; 2002-3217.pdf p.4)",
+    "answer": "I’m sorry, but the documents I have access to do not contain information on Tunisia’s date‑fruit export volumes for the 2025/2026 season. If you need that statistic, you may need to consult official Tunisian trade statistics or a source that specifically reports on Tunisian date‑palm exports.",
     "sources": [
       "DatePalm_DateGardening.pdf p.2",
       "DatePalm_DateGardening.pdf p.6",
-      "2002-3217.pdf p.5",
-      "2002-3217.pdf p.4",
-      "DatePalm_DateGardening.pdf p.1"
+      "2002-3217.pdf p.5"
     ],
     "model": "openai/gpt-oss-120b",
-    "llm_calls": 6,
-    "tokens_in": 10194,
-    "tokens_out": 1738,
-    "seconds": 4.0,
-    "date": "2026-12-30 01:18",
+    "llm_calls": 4,
+    "tokens_in": 4807,
+    "tokens_out": 907,
+    "seconds": 2.5,
+    "date": "2026-12-30 01:33",
     "trace": [
       {
         "tool": "search_documents",
@@ -273,109 +271,58 @@
           "2002-3217.pdf p.5"
         ],
         "error": null
-      },
-      {
-        "tool": "search_documents",
-        "args": {
-          "query": "exported dates Tunisia 2025"
-        },
-        "status": "ok",
-        "sources": [
-          "2002-3217.pdf p.4",
-          "2002-3217.pdf p.4",
-          "DatePalm_DateGardening.pdf p.1",
-          "DatePalm_DateGardening.pdf p.6"
-        ],
-        "error": null
       }
     ],
     "reviews": [
       "FIX: write the pdf and its page, or the full link, after each fact that comes from the documents or the web.",
-      "OK"
+      "FIX: write the pdf and its page, or the full link, after each fact that comes from the documents or the web."
     ],
     "card": {
       "verdict": "NOT COMPARABLE",
-      "why": "(DatePalm_DateGardening.pdf p.2) lists date varieties, (DatePalm_DateGardening.pdf p.6) notes harvest months, (DatePalm_DateGardening.pdf p.2) mentions disease outbreaks, (2002-3217.pdf p.5) provides reference citations, (2002-3217.pdf p.4) gives storage tips, (2002-3217.pdf p.4) repeats harvest months, (DatePalm_DateGardening.pdf p.1) reports a 2001 yield figure, (DatePalm_DateGardening.pdf p.6) gives storage tips.  ",
-      "best": "(DatePalm_DateGardening.pdf p.1), it supplies concrete yield data from a university publication.  ",
-      "tunisia": "NOT SURE, no source mentions Tunisia’s 2025/2026 export tonnage."
+      "why": "(DatePalm_DateGardening.pdf p.2) lists date varieties, (DatePalm_DateGardening.pdf p.6) describes harvest months, (DatePalm_DateGardening.pdf p.2) mentions disease impacts, (2002-3217.pdf p.5) cites various reference reports but none give export figures  ",
+      "best": "(2002-3217.pdf p.5), it is an official compilation of governmental and FAO reports  ",
+      "tunisia": "NOT SURE, no source provides Tunisia’s 2025/2026 export tonnage"
     }
   },
   "C1": {
     "question": "Which of our parcels got no treatment in 2026, and how can we detect the red palm weevil there?",
-    "answer": "I don’t have any record of the 2026 treatment schedule for your individual parcels, so I can’t tell you which ones received no treatment.\n\n**How to detect the red palm weevil in an untreated parcel (UK factsheet, adapted for Tunisia)**  \n\n* **Visual examination** – Look for early symptoms such as egg‑laying notches, cocoons at the base of the trunk, an eccentric crown, holes at the base, wilting or necrotic foliage, and tunnels or galleries in the bark. (Red_Palm_Weevil_Factsheet_2024.pdf p.6)  \n* **Pheromone traps** – Place male‑attractant pheromone traps around the palm canopy; captures indicate the presence of adult weevils. (Red_Palm_Weevil_Factsheet_2024.pdf p.6)  \n* **Acoustic monitoring** – Use a handheld acoustic detector to listen for the feeding/boring sounds of larvae inside the trunk. (Red_Palm_Weevil_Factsheet_2024.pdf p.6)  \n* **Infra‑red or thermal imaging** – Scan trunks for abnormal heat patterns that can reveal internal larval activity. (Red_Palm_Weevil_Factsheet_2024.pdf p.6)  \n* **Regular monitoring schedule** – Inspect each palm at least once a month during the active season (spring to early autumn) to catch early infestations. (Red_Palm_Weevil_Factsheet_2024.pdf p.6)\n\n**What is missing**\n\n* The specific detection details that appear on pages 2, 3, 4 and 5 of the Red Palm Weevil factsheet were not retrieved in the available search results, so those passages cannot be quoted here. If you can provide those pages or additional documentation, I can incorporate the missing information.",
+    "answer": "I’m sorry, but I don’t have any information about the treatment history of your individual parcels for 2026, so I can’t tell you which one received no treatment.  \n\nFor detecting the red palm weevil, the UK Red Palm Weevil Factsheet (2024) describes the following early‑stage signs and methods, which you can apply in Tunisia (though local conditions may differ):\n\n* **Early visual symptoms** – look for egg‑laying notches, cocoons at the base of the palm, an eccentric or uneven crown, wilting or desiccated foliage that mimics water stress, and holes at the base of cut palms【Red_Palm_Weevil_Factsheet_2024.pdf p.6】.  \n* **Internal damage** – the larvae tunnel inside the trunk, creating hollow sections that reduce mechanical strength; this may be detected by tapping the trunk and listening for a hollow sound or by using a drill/boroscope to inspect the interior【Red_Palm_Weevil_Factsheet_2024.pdf p.6】.  \n* **Monitoring** – regular inspections of trunks and crowns, especially after planting or transport, are essential because infestations are often only noticed after severe damage has occurred【Red_Palm_Weevil_Factsheet_2024.pdf p.6】.  \n\nIf you can locate the parcel that was untreated, focus inspections there using the signs above, and consider setting up pheromone traps or visual surveys to improve early detection.",
     "sources": [
+      "Red_Palm_Weevil_Factsheet_2024.pdf p.6",
       "Red_Palm_Weevil_Factsheet_2024.pdf p.2",
       "Red_Palm_Weevil_Factsheet_2024.pdf p.7",
-      "Red_Palm_Weevil_Factsheet_2024.pdf p.6",
-      "Red_Palm_Weevil_Factsheet_2024.pdf p.1",
-      "Red_Palm_Weevil_Factsheet_2024.pdf p.5",
-      "az1021.pdf p.6",
-      "DatePalm_DateGardening.pdf p.2"
+      "Red_Palm_Weevil_Factsheet_2024.pdf p.1"
     ],
     "model": "openai/gpt-oss-120b",
-    "llm_calls": 7,
-    "tokens_in": 14913,
-    "tokens_out": 2682,
-    "seconds": 5.7,
-    "date": "2026-12-30 01:18",
+    "llm_calls": 3,
+    "tokens_in": 3527,
+    "tokens_out": 917,
+    "seconds": 2.1,
+    "date": "2026-12-30 01:34",
     "trace": [
       {
         "tool": "search_documents",
         "args": {
-          "query": "red palm weevil detection visual inspection sap frass holes"
+          "query": "detect red palm weevil detection methods"
         },
         "status": "ok",
         "sources": [
+          "Red_Palm_Weevil_Factsheet_2024.pdf p.6",
           "Red_Palm_Weevil_Factsheet_2024.pdf p.2",
           "Red_Palm_Weevil_Factsheet_2024.pdf p.7",
-          "Red_Palm_Weevil_Factsheet_2024.pdf p.6",
-          "Red_Palm_Weevil_Factsheet_2024.pdf p.2"
-        ],
-        "error": null
-      },
-      {
-        "tool": "search_documents",
-        "args": {
-          "query": "pheromone traps red palm weevil"
-        },
-        "status": "ok",
-        "sources": [
-          "Red_Palm_Weevil_Factsheet_2024.pdf p.1",
-          "Red_Palm_Weevil_Factsheet_2024.pdf p.2",
-          "Red_Palm_Weevil_Factsheet_2024.pdf p.5",
-          "Red_Palm_Weevil_Factsheet_2024.pdf p.6"
-        ],
-        "error": null
-      },
-      {
-        "tool": "search_documents",
-        "args": {
-          "query": "pheromone traps red palm weevil detection"
-        },
-        "status": "ok",
-        "sources": [
-          "Red_Palm_Weevil_Factsheet_2024.pdf p.6",
-          "az1021.pdf p.6",
-          "DatePalm_DateGardening.pdf p.2",
-          "Red_Palm_Weevil_Factsheet_2024.pdf p.2"
+          "Red_Palm_Weevil_Factsheet_2024.pdf p.1"
         ],
         "error": null
       }
     ],
     "reviews": [
-      "FIX: these sources are not in the results: red_palm_weevil_factsheet_2024.pdf p.2, red_palm_weevil_factsheet_2024.pdf p.3, red_palm_weevil_factsheet_2024.pdf p.4, red_palm_weevil_factsheet_2024.pdf p.5",
-      "FIX: Cite the regular monitoring schedule from Red_Palm_Weevil_Factsheet_2024.pdf p.5 (not p.6) and explicitly note that the UK advice may need adaptation for Tunisia."
+      "OK"
     ],
-    "card": {
-      "verdict": "NOT COMPARABLE",
-      "why": "(Red_Palm_Weevil_Factsheet_2024.pdf p.2) describes past outbreaks and regulations but says nothing about parcel treatments, and (Red_Palm_Weevil_Factsheet_2024.pdf p.6) details detection methods (pheromone traps, acoustic/infrared) but does not mention any parcel status in 2026  ",
-      "best": "(Red_Palm_Weevil_Factsheet_2024.pdf p.6), it provides the most comprehensive, official guidance on detecting red palm weevil (detection techniques)  ",
-      "tunisia": "YES, red palm weevil is listed as present in Tunisia and the detection methods are applicable there."
-    }
+    "card": null
   },
   "C2": {
     "question": "How big is an adult red palm weevil according to our documents, and is this pest present in Tunisia?",
-    "answer": "Adult red palm weevils are relatively large insects.  According to the UK Red Palm Weevil factsheet, “Adults are large, about **35 mm long and 10 mm wide, although they can be up to 42 mm long and 16 mm wide**” (Red_Palm_Weevil_Factsheet_2024.pdf p.5).\n\nThe same factsheet lists the geographical distribution of the pest and includes **Tunisia** among the countries where the red palm weevil is present (Red_Palm_Weevil_Factsheet_2024.pdf p.5).  \n\n*Note: the size data come from a UK source and the distribution list is also UK‑based; actual measurements and prevalence in Tunisia may vary, but the documents confirm that the pest does occur there.*",
+    "answer": "Adult red palm weevils are relatively large insects.  In the UK factsheet they are described as “about 35 mm long and 10 mm wide, although they can be up to 42 mm long and 16 mm wide” (Red_Palm_Weevil_Factsheet_2024.pdf p.5).  \n\nThe pest is recorded as present in Tunisia.  The same factsheet lists Tunisia among the Mediterranean countries where the red palm weevil occurs (Red_Palm_Weevil_Factsheet_2024.pdf p.5).  \n\n*Note: these measurements and distribution refer to observations in the United Kingdom and the broader Mediterranean region; actual sizes and local prevalence in Tunisia may vary.*",
     "sources": [
       "Red_Palm_Weevil_Factsheet_2024.pdf p.1",
       "Red_Palm_Weevil_Factsheet_2024.pdf p.2",
@@ -386,10 +333,10 @@
     ],
     "model": "openai/gpt-oss-120b",
     "llm_calls": 6,
-    "tokens_in": 12478,
-    "tokens_out": 1331,
-    "seconds": 3.3,
-    "date": "2026-12-30 01:18",
+    "tokens_in": 14508,
+    "tokens_out": 1343,
+    "seconds": 3.1,
+    "date": "2026-12-30 01:34",
     "trace": [
       {
         "tool": "search_documents",
@@ -439,14 +386,14 @@
     ],
     "card": {
       "verdict": "AGREE",
-      "why": "(Red_Palm_Weevil_Factsheet_2024.pdf p.5) says adults are about 35 mm long (up to 42 mm) and (Red_Palm_Weevil_Factsheet_2024.pdf p.5) says the pest is present in Tunisia  ",
-      "best": "(Red_Palm_Weevil_Factsheet_2024.pdf p.5), because it is the recent official factsheet that lists current geographical distribution including Tunisia  ",
+      "why": "(Red_Palm_Weevil_Factsheet_2024.pdf p.5) says adults are about 35 mm long (up to 42 mm) and (Red_Palm_Weevil_Factsheet_2024.pdf p.5) says the pest is present in Tunisia.  ",
+      "best": "(Red_Palm_Weevil_Factsheet_2024.pdf p.5), because it gives detailed, recent official measurements from the 2024 factsheet.  ",
       "tunisia": "YES, the pest is recorded as present in Tunisia."
     }
   },
   "T1": {
     "question": "Which variety did we harvest the most in 2026, how much nitrogen fertilizer do the documents advise for palms, and what is the latest news about Tunisian date exports?",
-    "answer": "**Nitrogen fertilizer recommendations from the documents**\n\n- **Nevada (USA) – 2002‑3217.pdf**  \n  - “A granular fertilizer be applied to the soil at a rate of **1.5 lb (N) / 100 sq ft** of canopy area **4 times a year**, or **1 lb (N) / 100 sq ft** of canopy area **6 times a year**.” (2002‑3217.pdf p.2)  \n  - The same recommendation is repeated in the February‑March fertilizing guidance (2002‑3217.pdf p.1).  \n\n- **Arizona (USA) – DatePalm_DateGardening.pdf**  \n  - “Before the palm flowers open, apply a fertilizer mix with a ratio of **4‑1‑6‑2 Mg** (nitrogen, phosphorus, potassium, magnesium). An example of a fertilizer easily obtained using this ratio would be an **8‑2‑12‑4**. Nitrogen, potassium, and magnesium should have equivalent percentages of each nutrient in controlled‑release form.” (DatePalm_DateGardening.pdf p.3)  \n\nThese recommendations are from U.S. sources (Nevada and Arizona) and may differ from optimal practices in Tunisia.\n\n---\n\n**What we could not retrieve**\n\n- **Variety harvested the most in 2026:** No farm production data were available through the tools, so the most‑harvested variety for 2026 cannot be provided.  \n- **Latest news about Tunisian date exports:** No current news source was accessible via the available tools, so the latest export news cannot be supplied.  \n\nIf you have a farm database or a specific news source you’d like queried, please let me know and I can try again.",
+    "answer": "**Nitrogen fertilizer recommendations from the documents**\n\n- **Nevada (USA) – 2002‑3217.pdf**  \n  - “High nitrogen fertilizers are not recommended for palms. For palms in general, it is recommended that a granular fertilizer be applied to the soil at a rate of **1.5 lb (N) / 100 sq ft of canopy area 4 times a year, or 1 lb (N) / 100 sq ft of canopy area 6 times a year**.” (2002‑3217.pdf p.2)  \n  - The same recommendation appears in the February‑March fertilizing schedule: “apply a fertilizer mix with a ratio of **4‑1‑6‑2 Mg (nitrogen, phosphorus, potassium, magnesium)** … an example … 8‑2‑12‑4.” (2002‑3217.pdf p.1)\n\n- **Arizona (USA) – DatePalm_DateGardening.pdf**  \n  - “In the second half of February and into early March, before the palm flowers open, apply a fertilizer mix with a ratio of **4‑1‑6‑2 Mg (nitrogen, phosphorus, potassium, magnesium)** … an example … 8‑2‑12‑4.” (DatePalm_DateGardening.pdf p.3)\n\n> **Note:** The fertilizer rates and ratios above are taken from U.S. (Nevada and Arizona) publications. Soil types, climate, and agronomic practices in Tunisia can differ, so these recommendations may need to be adjusted for local Tunisian conditions.\n\n**What we could not find**\n\n- **Variety harvested the most in 2026:** No farm database or harvest records were available through the tools, so this information is missing.  \n- **Latest news about Tunisian date exports:** No news source was accessible via the tools, so the latest export news could not be retrieved.  \n\nIf you can provide a farm database query or a news source, I can extract the specific details you need.",
     "sources": [
       "2002-3217.pdf p.2",
       "DatePalm_DateGardening.pdf p.2",
@@ -454,11 +401,11 @@
       "2002-3217.pdf p.1"
     ],
     "model": "openai/gpt-oss-120b",
-    "llm_calls": 4,
-    "tokens_in": 5012,
-    "tokens_out": 2375,
-    "seconds": 4.2,
-    "date": "2026-12-30 01:19",
+    "llm_calls": 6,
+    "tokens_in": 10097,
+    "tokens_out": 3131,
+    "seconds": 5.7,
+    "date": "2026-12-30 01:34",
     "trace": [
       {
         "tool": "search_documents",
@@ -476,13 +423,14 @@
       }
     ],
     "reviews": [
+      "FIX: Add a note that the fertilizer advice from the PDFs (USA) may differ for Tunisian conditions.",
       "OK"
     ],
     "card": {
-      "verdict": "NOT COMPARABLE",
-      "why": "(2002-3217.pdf p.2) recommends 1.5 lb N/100 sq ft 4×/yr, (DatePalm_DateGardening.pdf p.3) suggests a 4‑1‑6‑2 Mg fertilizer ratio, (DatePalm_DateGardening.pdf p.2) only lists varieties with no 2026 harvest data, no source mentions Tunisian export news  ",
-      "best": "(2002-3217.pdf p.2), because it gives a specific, quantitative fertilizer rate from an official‑type extension document  ",
-      "tunisia": "YES, the nitrogen recommendation and temperature guideline are applicable to Tunisian palm cultivation."
+      "verdict": "DISAGREE",
+      "why": "(2002-3217.pdf p.2) says apply 1.5 lb N/100 sq ft 4 times a year (or 1 lb N/100 sq ft 6 times) while (DatePalm_DateGardening.pdf p.3) says use a 4‑1‑6‑2 Mg fertilizer ratio (e.g., 8‑2‑12‑4) (DatePalm_DateGardening.pdf p.2) gives no 2026 harvest data and none mention Tunisian exports  ",
+      "best": "(2002-3217.pdf p.2), because it provides a clear, quantified nitrogen rate and temperature guideline  ",
+      "tunisia": "NOT SURE, no source provides information on Tunisian date export news."
     }
   }
 }

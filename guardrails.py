@@ -16,8 +16,8 @@ def check_question(question):
         return "I can't change or show my rules. I can help you with date palms, dates and our farm."
     return None
 def clean(text):
-    # the llm uses special dashes and spaces, so I put the normal ones to compare the words
-    return text.replace("\u2011", "-").replace("\u202f", " ").replace("\u00a0", " ")
+    # the llm uses special dashes, spaces and brackets, so I put the normal ones to compare the words
+    return text.replace("\u2011", "-").replace("\u202f", " ").replace("\u00a0", " ").replace("【", "(").replace("】", ")")
 def check_sources(answer, messages):
     # each pdf page and each link of the answer must be in the results of the tools
     answer = clean(answer).lower()  # lower : AZ1021.pdf and az1021.pdf are the same file
