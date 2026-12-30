@@ -1,4 +1,5 @@
 import json  # to send the results to the llm as text
+import re  # to cut the question in sentences
 from langchain.tools import tool  # like in TP3
 from rag import retrieve, MIN_SCORE, TOP_K  # my old retriever, its minimum score and its 4 chunks
 from sql_tool import run_sql  # runs a SELECT on farm.db
@@ -6,7 +7,7 @@ from web_tool import web_search  # search with Exa
 # the country of each pdf, because an advice from there can be wrong for Tunisia
 COUNTRY = {"2002-3217.pdf": "Nevada, USA", "az1021.pdf": "Arizona, USA", "DatePalm_DateGardening.pdf": "Arizona, USA",
            "Red_Palm_Weevil_Factsheet_2024.pdf": "UK"}
-current = {"question": "", "seen": set()}  # the question of the user, and the chunks already given for it
+current = {"question": "", "seen": set()}  # the question of the user, the chunks and the links already given for it
 def new_question(question):
     current["question"] = question
     current["seen"] = set()  # a new question starts with an empty list
@@ -17,8 +18,11 @@ def search_documents(query: str) -> str:
     The query must be in english. If you search again, you get other passages, never the same ones.
     Returns passages with their file and page."""
     k = TOP_K + len(current["seen"])  # I go further in the list when some chunks are already given
-    # 2 searches : the words of the llm and the words of the user, because the llm changes the question
-    found = retrieve(query, k=k) + retrieve(current["question"] or query, k=k)
+    # the words of the llm, then each sentence of the user alone, because "check the web" in the same search hides the good page
+    found = retrieve(query, k=k)
+    for sentence in re.split(r"(?<=[.?!])\s+", current["question"].strip()):
+        if sentence:  # empty when I test the tool alone
+            found += retrieve(sentence, k=k)
     found.sort(key=lambda c: c["score"], reverse=True)  # the best score first
     chunks = []
     for c in found:
@@ -46,11 +50,16 @@ def query_sql(query: str) -> str:
 def search_web(query: str) -> str:
     """Search the web for recent or external information (news, exports, prices, situation in Tunisia).
     Returns short texts with their links and dates."""
-    return json.dumps(web_search(query), ensure_ascii=False)  # links, dates and official or other
+    result = web_search(query)  # links, dates and official or other
+    if result["status"] == "ok":
+        new = [r for r in result["results"] if r["source"] not in current["seen"]]  # never the same link twice, like the chunks
+        current["seen"].update(r["source"] for r in new)
+        result = {"status": "ok" if new else "empty", "results": new}  # empty : nothing new, the agent must stop or change
+    return json.dumps(result, ensure_ascii=False)
 all_tools = [search_documents, query_sql, search_web]  # the agent gets this list
 # small test without the llm
 if __name__ == "__main__":
     for t in all_tools:
         print(t.name, t.args)  # what the llm will see : the name and the arguments
     print(search_documents.invoke({"query": "best time to remove offshoots"})[:300])  # only the start, it's long
-    print(query_sql.invoke({"query": "SELECT name, variety_id FROM parcels WHERE region = 'Kebili'"}))  # names and not numbers
+    print(query_sql.invoke({"query": "SELECT COUNT(*) AS parcels FROM parcels"}))  # I have 8 parcels
