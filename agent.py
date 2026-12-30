@@ -192,7 +192,7 @@ def ask_agent(question, thread_id="1", agent=graph):
 def show(question, result):  # prints the question, the tools used and the answer
     print("\n==============================\nquestion :", question)
     for t in result["trace"]:
-        print("  tool :", t["tool"], t["args"], "->", t["status"], t["sources"], t["error"] or "")
+        print("  tool :", t["tool"], t["args"], "|", t["status"], t["sources"], t["error"] or "")
     for review in result["reviews"]:
         print("  critic :", review)  # OK, or what was corrected
     print("answer :", result["answer"])

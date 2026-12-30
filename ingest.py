@@ -26,7 +26,7 @@ def clean_text(text):
     text = re.sub(r"\.{4,}", " ", text)
     # lines are cut in the middle of sentences, so join them
     text = text.replace("\n", " ")
-    # double spaces -> one space
+    # double spaces become one space
     text = re.sub(r"\s+", " ", text)
     return text.strip()
 

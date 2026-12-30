@@ -9,7 +9,7 @@ def get_model():
 def build_index():
     pages = clean_pages(load_documents())
     chunks = split_into_chunks(pages)
-    # chunks -> vectors
+    # the chunks become vectors
     model = get_model()
     texts = [c["text"] for c in chunks]
     embeddings = model.encode(texts, normalize_embeddings=True)

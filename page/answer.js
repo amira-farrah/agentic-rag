@@ -9,10 +9,12 @@ function webLink(url) {  // shows only the name of the site
   const site = url.split("/")[2].replace("www.", "");
   return `<a class="source" target="_blank" rel="noopener" href="${url}">${site}</a>`;
 }
-function line(text) {
+function line(text) {  // the llm writes stars and long dashes, I show normal text
   return safe(text)
-    .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
-    .replace(/\*([^*]+)\*/g, "<i>$1</i>")
+    .replace(/\*\*(.+?)\*\*/g, "$1")
+    .replace(/\*([^*]+)\*/g, "$1")
+    .replace(/ +[\u2013\u2014] +/g, ", ")
+    .replace(/[\u2010-\u2015]/g, "-")
     .replace(/([\w-]+\.pdf),? p\.? ?(\d+)/g, pdfLink)
     .replace(/https?:\/\/[^\s)\]|*<]+[^\s)\]|*<.,;]/g, webLink);
 }

@@ -2,7 +2,7 @@
 const chat = document.getElementById("chat");
 const input = document.getElementById("question");
 const send = document.getElementById("send");
-const thread = crypto.randomUUID();  // the number of this conversation. a new page = a new number = an empty memory
+const thread = crypto.randomUUID();  // the number of this conversation, a new page has a new number and an empty memory
 const TITLES = { single: "Single agent", multi: "Multi-agent" };
 
 async function ask(question, system, box) {

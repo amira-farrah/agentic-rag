@@ -24,7 +24,7 @@ Context:
 Question: {question}
 Answer:"""
 def retrieve(question, k=TOP_K):
-    # question -> vector, then take the k closest chunks
+    # question to vector, then take the k closest chunks
     q_emb = model.encode([question], normalize_embeddings=True)
     res = collection.query(query_embeddings=q_emb.tolist(), n_results=k)
     chunks = []
@@ -34,7 +34,7 @@ def retrieve(question, k=TOP_K):
             "text": res["documents"][0][i],
             "source": res["metadatas"][0][i]["source"],
             "page": res["metadatas"][0][i]["page"],
-            # cosine distance -> similarity
+            # cosine distance to similarity
             "score": round(1 - res["distances"][0][i], 3)
         })
     return chunks
@@ -54,7 +54,7 @@ def generate_answer(question, chunks):
     return response
 def ask(question, k=TOP_K):
     chunks = retrieve(question, k)  # first search in the pdfs
-    # best chunk too far from the question -> no need to call the llm
+    # best chunk too far from the question, no need to call the llm
     if len(chunks) == 0 or chunks[0]["score"] < MIN_SCORE:
         return {"answer": NO_ANSWER, "chunks": chunks, "sources": [],
                 "llm_calls": 0, "tokens_in": 0, "tokens_out": 0}
