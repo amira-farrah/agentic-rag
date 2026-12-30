@@ -2,19 +2,24 @@
 import uuid  # to give a new number to each conversation
 import streamlit as st
 from agent import ask_agent
+from multi import ask_team
 EXAMPLES = ["Which variety did we harvest the most in 2025?", "How long is an adult red palm weevil? Check our documents and the web.",
             "Which of our parcels are in Kebili, and when should palms be fertilized?"]
-NAMES = {"search_documents": "pdf", "query_sql": "farm.db", "search_web": "web"}  # easier to read than the names of the functions
+NAMES = {"search_documents": "pdf", "query_sql": "farm.db", "search_web": "web",
+         "ask_documents_agent": "documents agent", "ask_farm_agent": "farm agent", "ask_web_agent": "web agent"}  # easier to read than the names of the functions
 st.set_page_config(page_title="Farm assistant", page_icon="🌴")
 st.title("🌴 Farm assistant")
 st.caption("It searches in 4 pdfs, in the database of the farm and on the web, then it checks its answer")
 if "history" not in st.session_state:  # streamlit runs the file again at each click, so I keep the chat here
     st.session_state.history = []
     st.session_state.thread = str(uuid.uuid4())  # the number of the conversation, for the memory of the agent
+def new_conversation():
+    st.session_state.history = []
+    st.session_state.thread = str(uuid.uuid4())  # new number = empty memory
 with st.sidebar:
-    if st.button("New conversation"):
-        st.session_state.history = []
-        st.session_state.thread = str(uuid.uuid4())  # new number = empty memory
+    st.button("New conversation", on_click=new_conversation)
+    # the 2 architectures don't have the same memory, so a change starts a new conversation
+    system = st.radio("Architecture", ["Single agent", "Multi-agent"], on_change=new_conversation)
     st.subheader("Try a question")
     clicked = None
     for example in EXAMPLES:
@@ -34,7 +39,7 @@ def show_path(r):
     with st.expander(f"How I found it : {r['llm_calls']} llm calls, {r['tokens_in'] + r['tokens_out']} tokens, {r['seconds']} s"):
         for i, t in enumerate(r["trace"], start=1):
             st.markdown(f"**{i}. {NAMES.get(t['tool'], t['tool'])}** : {t['status']}")
-            st.code(t["args"].get("query", str(t["args"])), language="sql" if t["tool"] == "query_sql" else None)
+            st.code(t["args"].get("query") or t["args"].get("task") or str(t["args"]), language="sql" if t["tool"] == "query_sql" else None, wrap_lines=True)
             for source in dict.fromkeys(t["sources"]):  # each source only one time
                 st.markdown("- " + source)
             if t["error"]:
@@ -58,6 +63,6 @@ if question:
     st.chat_message("user").write(question)
     with st.chat_message("assistant"):
         with st.spinner("I search and I check my answer..."):
-            r = ask_agent(question, st.session_state.thread)
+            r = (ask_team if system == "Multi-agent" else ask_agent)(question, st.session_state.thread)
         show_answer(r)
     st.session_state.history.append((question, r))

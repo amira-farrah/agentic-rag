@@ -3,17 +3,18 @@ import os  # to check the files
 import sys  # to read the letter from the terminal
 import time  # for the pauses and the seconds
 from agent import ask_agent, docs_graph, graph, LLM_DOWN  # my agents
+from multi import ask_team  # my multi-agent
 from questions import QUESTIONS  # the same 10 questions for all the systems
 from rag import ask, LLM_MODEL  # my old rag
 PAUSE = 20  # seconds between 2 questions, groq has a limit per minute
-def run_agent(question, agent, thread):
-    r = ask_agent(question, thread_id=thread, agent=agent)
+def run_agent(r):  # r is the result of my single agent or of my multi-agent
     if r["answer"] == LLM_DOWN:
         raise RuntimeError("groq not available")  # not saved, so it is asked again at the next run
     r["sources"] = list(dict.fromkeys(s for t in r["trace"] for s in t["sources"]))  # each source only one time
     return r
-# A : old rag, B : agent with only the pdfs, D : agent with the 3 sources. each question is a new conversation
-SYSTEMS = {"A": ask, "B": lambda q: run_agent(q, docs_graph, "B" + q), "D": lambda q: run_agent(q, graph, "D" + q)}   # C comes later
+# A : old rag, B : agent with only the pdfs, C : multi-agent, D : agent with the 3 sources. each question is a new conversation
+SYSTEMS = {"A": ask, "B": lambda q: run_agent(ask_agent(q, "B" + q, docs_graph)),
+           "C": lambda q: run_agent(ask_team(q, "C" + q)), "D": lambda q: run_agent(ask_agent(q, "D" + q, graph))}
 def run(system):  # asks all the questions to one system
     os.makedirs("results", exist_ok=True)  # folder for the answers
     path = f"results/{system}.json"  # one file per system
