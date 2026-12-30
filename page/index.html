@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الصحراء</title>
+  <link rel="stylesheet" href="/page/style.css">
+</head>
+<body>
+  <!-- top : the desert, the caravan goes where the agents work -->
+  <div id="top">
+    <h1 lang="ar">الصحراء</h1>
+    <p>my assistant for the date palm farm<br>Amira Farrah, 5ème année Génie Informatique DS</p>
+    <svg id="desert" viewBox="0 0 1000 190"></svg>
+  </div>
+  <main>
+    <p id="now">The caravan is waiting for a question.</p>
+    <div id="chat">
+      <div id="examples">
+        <p>You can ask for example:</p>
+        <button>Which variety did we harvest the most in 2025?</button>
+        <button>Which of our parcels are in Kebili, and when should palms be fertilized?</button>
+        <button>How long is an adult red palm weevil? Check our documents and the web.</button>
+      </div>
+    </div>
+    <form>
+      <input id="question" autocomplete="off" maxlength="500" placeholder="Write your question here" aria-label="Your question">
+      <button id="send">Send</button>
+      <div id="options">
+        <label><input type="radio" name="system" value="single" checked> single agent</label>
+        <label><input type="radio" name="system" value="multi"> multi-agent</label>
+        <label><input type="radio" name="system" value="both"> compare the two</label>
+        <a href="/">new conversation</a>
+      </div>
+    </form>
+  </main>
+  <script src="/page/desert.js"></script>
+  <script src="/page/answer.js"></script>
+  <script src="/page/main.js"></script>
+</body>
+</html>

@@ -1,9 +1,15 @@
 # the functional tests of the cahier des charges, all in one run
+# python functional_tests.py : my single agent, python functional_tests.py multi : my multi-agent
 import json  # to save the results
 import os  # to change the key of the web for the error test
+import sys  # to read the word after the name of the file
 import time  # for the pauses
 from agent import ask_agent, LLM_DOWN
 from guardrails import clean  # to compare the words without the special spaces
+from multi import ask_team
+MULTI = "multi" in sys.argv
+ask = ask_team if MULTI else ask_agent  # the same tests for the 2 architectures
+FILE = "results/functional_tests_multi.json" if MULTI else "results/functional_tests.json"
 PAUSE = 5  # seconds between 2 questions
 # questions = asked in the same conversation, tools = the tools it must use, words = what the last answer must contain
 TESTS = [
@@ -25,7 +31,7 @@ def run_test(test, number):
     if test.get("status") == "error":
         os.environ["EXA_API_KEY"] = "wrong_key"  # I break the web on purpose
     for question in test["questions"]:
-        r = ask_agent(question, thread_id=f"test{number}")  # one conversation for each test
+        r = ask(question, thread_id=f"test{number}")  # one conversation for each test
     os.environ["EXA_API_KEY"] = key  # the good key again
     used = {t["tool"] for t in r["trace"]}
     problems = [f"tool not used : {t}" for t in test["tools"] if t not in used]
@@ -46,7 +52,7 @@ if __name__ == "__main__":
         r, problems = run_test(test, number)
         print(number, "|", test["name"], "|", "good" if not problems else "TO CHECK : " + ", ".join(problems), "|", r["llm_calls"], "calls")
         saved.append({"name": test["name"], "questions": test["questions"], "problems": problems, **r})  # ** : all the content of r
-        with open("results/functional_tests.json", "w", encoding="utf-8") as f:
+        with open(FILE, "w", encoding="utf-8") as f:
             json.dump(saved, f, indent=2, ensure_ascii=False)
         time.sleep(PAUSE)
     print(sum(not s["problems"] for s in saved), "/", len(TESTS), "good")
