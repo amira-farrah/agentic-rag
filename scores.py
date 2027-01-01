@@ -14,10 +14,10 @@ SCORES = {
 # the answers with something that is false or that is not in the sources, even a small thing
 NOT_IN_SOURCES = {
     "A": {},
-    "B": {"D3": "carry the offshoot upright", "D4": "name of the fungus and symptoms, from its own knowledge",
+    "B": {"D2": "explains the months with the weather, it's not in the pdf", "D3": "carry the offshoot upright", "D4": "name of the fungus and symptoms, from its own knowledge",
           "C1": "drill and boroscope in the trunk"},
     "C": {"D3": "ties the fronds of the mother palm, in the pdf it's the offshoot", "D4": "says that the Bayoud caused the losses in Iraq",
-          "C1": "sawdust and hollow sound", "C2": "says that the 4 pdfs don't have the size, but it is on page 5"},
+          "W1": "says that the season ends in July, without a source", "C1": "sawdust and hollow sound", "C2": "says that the 4 pdfs don't have the size, but it is on page 5"},
     "D": {"D2": "says that May to August is good in Tunisia, without a source", "D3": "or a sharp saw",
           "D4": "name of the fungus, from its own knowledge", "C1": "faint rustling in the trunk"},
 }
