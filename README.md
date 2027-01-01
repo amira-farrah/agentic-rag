@@ -2,6 +2,8 @@
 
 Amira Farrah, 5ème année Génie Informatique DS, Groupe Anglo. Mini-project of the module Prompt Engineering & Agentic IA, done alone.
 
+Demo video: https://youtu.be/eoseQaHBqA4
+
 This is an assistant for a date palm grower in the south of Tunisia. You ask a question and it chooses where to search: in 4 PDFs about the date palm, in the database of the farm, or on the web. The data of the farm is invented, but the names of the regions and the varieties are real.
 
 ![My page with one question answered by the two architectures](interface.png)
